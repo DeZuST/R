@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "title": "Свадьба в ботаническом саду",
+    "category": "репортаж",
+    "amount": 120,
+    "completed": true
+  },
+  {
+    "id": 2,
+    "title": "Портретная съёмка в студии",
+    "category": "портреты",
+    "amount": 45,
+    "completed": false
+  },
+  {
+    "id": 3,
+    "title": "Закат у моря",
+    "category": "пейзажи",
+    "amount": 35,
+    "completed": true
+  },
+  {
+    "id": 4,
+    "title": "Семейная прогулка в парке",
+    "category": "портреты",
+    "amount": 60,
+    "completed": false
+  }
+]
